@@ -5,7 +5,7 @@ plugins = []
   [functions."*"]
 
 [build]
-publish = "C:\\Users\\cvs20\\OneDrive\\Desktop\\Sites\\wwb\\richmondvillage-com-au"
+publish = "."
 publishOrigin = "default"
 
   [build.environment]
