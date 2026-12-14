@@ -1,0 +1,12031 @@
+plugins = []
+
+[functions]
+
+  [functions."*"]
+
+[build]
+publish = "C:\\Users\\cvs20\\OneDrive\\Desktop\\Sites\\wwb\\richmondvillage-com-au"
+publishOrigin = "default"
+
+  [build.environment]
+
+  [build.processing]
+
+    [build.processing.css]
+
+    [build.processing.html]
+
+    [build.processing.images]
+
+    [build.processing.js]
+
+  [build.services]
+
+[[headers]]
+for = "/*"
+
+  [headers.values]
+  X-Content-Type-Options = "nosniff"
+  Referrer-Policy = "strict-origin-when-cross-origin"
+  X-Frame-Options = "SAMEORIGIN"
+
+[[headers]]
+for = "/assets/*"
+
+  [headers.values]
+  Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+for = "/img/*"
+
+  [headers.values]
+  Cache-Control = "public, max-age=2592000"
+
+[[headers]]
+for = "/wp-content/*"
+
+  [headers.values]
+  Cache-Control = "public, max-age=2592000"
+
+[[headers]]
+for = "/media/*"
+
+  [headers.values]
+  Cache-Control = "public, max-age=2592000"
+
+[[redirects]]
+from = "/index/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/default/"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/order/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/default-2/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/menu-2/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/order-2/"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/order-3/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/default-2-2/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/main-2-3/"
+to = "/moreinfo/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/order-4/"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/main-2-4/"
+to = "/page_id_79/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/order-5/"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/main-2-6/"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/www-millhouse-com-au/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_16/"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_17/"
+to = "/things-to-do/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_18/"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_19/"
+to = "/weddings-and-events/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_20/"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_21/"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_22/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_23/"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_25/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_26/"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_28/"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_29/"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_30/"
+to = "/shops-and-galleries/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_31/"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_32/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_33/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_34/"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_35/"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_36/"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_37/"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_38/"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_39/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_40/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_41/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_42/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_43/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_44/"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_45/"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_46/"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_47/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_48/"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_49/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_50/"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_51/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_52/"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_53/"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_54/"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_80/"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_88/"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/default-2-4/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/main-2-7/"
+to = "/weddings-and-events/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/menu-2-2/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/order-6/"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/default-2-5/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary-2/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/default-2-6/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/menu-2-3/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/order-7/"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/default-2-7/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/main-2-11/"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/menu-2-4/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/order-8/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/default-2-8/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/main-2-12/"
+to = "/things-to-do/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/menu-2-5/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/order-9/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/main/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/barracks/"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/clarence/"
+to = "/community/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/aboutus-2/"
+to = "/about/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accommodation-2/"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/brunyisland-2/"
+to = "/day-trips/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/catering-2/"
+to = "/weddings-and-events/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/celebrants-2/"
+to = "/weddings-and-events/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/ceremonyvenues-2/"
+to = "/weddings-and-events/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/clarence-2/"
+to = "/community/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/convicttrail/"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/dining/"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/hobart/"
+to = "/day-trips/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/huonvalley/"
+to = "/day-trips/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/index-2/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/mariaisland/"
+to = "/day-trips/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/mountfield/"
+to = "/day-trips/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/nugent/"
+to = "/day-trips/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/portarthur/"
+to = "/day-trips/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/receptionvenues/"
+to = "/weddings-and-events/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/services/"
+to = "/community/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/shopping/"
+to = "/shops-and-galleries/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/soundlighting/"
+to = "/weddings-and-events/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/thingstodo/"
+to = "/things-to-do/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/vehiclehire/"
+to = "/weddings-and-events/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/index-2-2/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/vineyards/"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/weddings/"
+to = "/weddings-and-events/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/plans/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/main-3/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/default-2-9/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/default-2-10/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/main-2-13/"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/menu-2-6/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/order-10/"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/menu-2-7/"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/main-2-16/"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/ebvs/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/introduction/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/kingisland/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/links/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/location/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/newsletter/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/pierce_brosnan/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/progeny/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/sale_report/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/sales_enquiries/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/sires_in_use/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/the_boss/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/default-2-11/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/default-2-12/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/menu/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/home/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/index2/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/index_htm/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/index_page_id_14_pg_1/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/index_page_id_14_pg_2/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/index_page_id_14_pg_3/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/index_page_id_14_pg_4/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/index_page_id_14_pg_5/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/int_cam_jp_hobart_article_-_ja_nn/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/index-2-3/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/login__/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/menu-3/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/p_1/"
+to = "/cat_1/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_11/"
+to = "/page_id_10/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_126/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_14/"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_14_pg_1/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_14_pg_2/"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_14_pg_3/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_14_pg_4/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_14_pg_5/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_3/"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_7/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_8/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_9/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/lightneasy_do_login/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/main-2-18/"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/main-2-19/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/default-2-13/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/default-2-14/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/main-2-20/"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/menu-2-8/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/order-11/"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/default-2-15/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/main-2-21/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/menu-2-9/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/order-12/"
+to = "/shops-and-galleries/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/main-2-22/"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/default-2-16/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/main-2-23/"
+to = "/shops-and-galleries/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/menu-2-10/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/order-13/"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/default-2-17/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/default-2-18/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/main-2-25/"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/menu-2-11/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/order-14/"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/default-2-19/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/main-2-26/"
+to = "/shops-and-galleries/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/menu-2-12/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/order-15/"
+to = "/shops-and-galleries/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/main-5/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/default-2-20/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/main-2-28/"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/menu-2-13/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/order-16/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/default-2-21/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/menu-2-14/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/order-17/"
+to = "/shops-and-galleries/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/aboutus-2-2/"
+to = "/community/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/contacts/"
+to = "/community/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/history-2-2/"
+to = "/community/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/introduction-2/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/links-2/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/sponsorship/"
+to = "/community/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/summercup2000/"
+to = "/community/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/shsc/"
+to = "/community/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/laurel_cottage/"
+to = "/page_id_79/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/main-2-30/"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/starandgarter/"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/welcome/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/index-2-4/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/video/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/bookings/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/moreinfo-2/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/loadview_id_28912_ext_iframe/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/blog-2/"
+to = "/blog/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/contact-us/"
+to = "/contact/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/%20retail/granary/default.htm"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/history/..%255caccom%255crichmondarms%255cdefault.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/index.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/pages/lightneasy.php"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/coachmans%20rest/main.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/retail/bridge%20books/main.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/alpha/www.millhouse.com.au"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/exhibition%20space/granary.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/_vti_bin/shtml.dll/attract/carriages/menu.html/map"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/bicycle%20hire/main.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/_vti_bin/shtml.dll/attract/maze/menu.html/map"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/_vti_bin/shtml.dll/attract/needaguide/menu.html/map"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/_vti_bin/shtml.dll/eats/mafoosies/menu.html/map"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/sale%20report.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/sires%20in%20use.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/the%20boss.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/pierce%20brosnan.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/sales%20enquiries.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/_vti_bin/shtml.dll/menu.html/map"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/_vti_bin/shtml.dll/retail/granary/menu.html/map"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/_vti_bin/shtml.dll/retail/lark/menu.html/map"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/_vti_bin/shtml.dll/scs/ewenique/menu.html/map"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/_vti_bin/shtml.dll/scs/woodcraft/menu.html/map"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wedding%20package/moreinfo.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wedding%20package/bookings.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/zoom/thumbs.db"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/_retail/granary/default.html"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/aboutus.html"
+to = "/aboutus/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/barracks/history.html"
+to = "/history-2/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/barracks/order.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/colonial/ashmore.html"
+to = "/ashmore/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/colonial/bridgec.html"
+to = "/bridgec/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/colonial/default.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/colonial/main.html"
+to = "/main-2/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/colonial/menu.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/colonial/order.html"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/colonial/poplar.html"
+to = "/poplar/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/colonial/willow.html"
+to = "/willow/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/curries/main.html"
+to = "/main-2-2/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/curries/order.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/default.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/hollyhock/main.html"
+to = "/moreinfo/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/hollyhock/moreinfo.html"
+to = "/moreinfo/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/hollyhock/order.html"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/laurel/main.html"
+to = "/page_id_79/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/laurel/order.html"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/main.html"
+to = "/main-2-5/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/richmondarms/main.html"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accommod.html"
+to = "/accommod/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accommodation.html"
+to = "/accommodation/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/alpha/default.html"
+to = "/default-2-3/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/alpha/www-millhouse-com-au.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_16.html"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_17.html"
+to = "/things-to-do/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_18.html"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_19.html"
+to = "/weddings-and-events/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_20.html"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_21.html"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_22.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_23.html"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_25.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_26.html"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_28.html"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_29.html"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_30.html"
+to = "/shops-and-galleries/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_31.html"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_32.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_33.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_34.html"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_35.html"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_36.html"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_37.html"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_38.html"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_39.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_40.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_41.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_42.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_43.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_44.html"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_45.html"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_46.html"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_47.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_48.html"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_49.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_50.html"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_51.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_52.html"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_53.html"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_54.html"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_80.html"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attachment_id_88.html"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/carriages/default.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/carriages/main.html"
+to = "/weddings-and-events/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/carriages/menu.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/carriages/order.html"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/celebrant/marriage.html"
+to = "/marriage/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/crvwt/main.html"
+to = "/main-2-8/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/default.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/exhibition_space/granary.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/main.html"
+to = "/main-2-9/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/maze/default.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/maze/main.html"
+to = "/main-2-10/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/maze/menu.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/maze/order.html"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/modelvillage/default.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/modelvillage/main.html"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/modelvillage/menu.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/modelvillage/order.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/needaguide/default.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/needaguide/main.html"
+to = "/things-to-do/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/needaguide/menu.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/needaguide/order.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/portraits/main.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/zoodoo/zoodoo.html"
+to = "/zoodoo/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/barracks.html"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/brunyisland.html"
+to = "/brunyisland/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/calendar.html"
+to = "/calendar/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cat_1.html"
+to = "/cat_1/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/catering.html"
+to = "/catering/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/celebrants.html"
+to = "/celebrants/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/ceremonyvenues.html"
+to = "/ceremonyvenues/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/clarence.html"
+to = "/community/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/aboutus.html"
+to = "/zh/about/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/accommodation.html"
+to = "/zh/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/brunyisland.html"
+to = "/zh/bruny-island/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/catering.html"
+to = "/zh/catering/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/celebrants.html"
+to = "/zh/celebrants/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/ceremonyvenues.html"
+to = "/zh/ceremony-venues/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/clarence.html"
+to = "/community/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/convicttrail.html"
+to = "/zh/convict-trail/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/dining.html"
+to = "/zh/dining/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/hobart.html"
+to = "/zh/hobart/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/huonvalley.html"
+to = "/zh/huon-valley/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/index.html"
+to = "/zh/richmond/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/mariaisland.html"
+to = "/zh/maria-island/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/mountfield.html"
+to = "/zh/mount-field/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/nugent.html"
+to = "/zh/nugent/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/portarthur.html"
+to = "/zh/port-arthur/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/receptionvenues.html"
+to = "/zh/reception-venues/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/services.html"
+to = "/zh/services/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/shopping.html"
+to = "/zh/shopping/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/soundlighting.html"
+to = "/zh/sound-and-lighting/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/thingstodo.html"
+to = "/zh/things-to-do/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/vehiclehire.html"
+to = "/zh/wedding-cars/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/video/index.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/vineyards.html"
+to = "/zh/vineyards/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/weddings.html"
+to = "/zh/weddings/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/conrad/plans.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/convict.html"
+to = "/convict/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/convicttrail.html"
+to = "/convicttrail-2/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/daytrips.html"
+to = "/daytrips/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/default.html"
+to = "/default-3/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/dine.html"
+to = "/dine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/dining.html"
+to = "/dining-2/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/eats/ashmore/main.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/eats/default.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/eats/mafoosies/default.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/eats/mafoosies/main.html"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/eats/mafoosies/menu.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/eats/mafoosies/order.html"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/eats/main.html"
+to = "/main-2-14/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/eats/stuckis/main.html"
+to = "/main-2-15/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/eats/stuckis/menu.html"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/for-locals.html"
+to = "/for-locals/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/gallery/main.html"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/ebvs.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/introduction.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/kingisland.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/links.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/location.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/newsletter.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/pierce_brosnan.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/progeny.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/sale_report.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/sales_enquiries.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/sires_in_use.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/the_boss.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/hair.html"
+to = "/hair/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/history/--/accom/richmondarms/default.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/history/default.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/history/main.html"
+to = "/main-2-17/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/history/menu.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/history.html"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/hobart.html"
+to = "/hobart-2/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/home.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/huonvalley.html"
+to = "/huonvalley-2/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/index2.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/index_htm.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/index_page_id_14_pg_1.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/index_page_id_14_pg_2.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/index_page_id_14_pg_3.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/index_page_id_14_pg_4.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/index_page_id_14_pg_5.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/int_cam_jp_hobart_article_------_ja_nn.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/mail_subdomain/index.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/mail_subdomain/login__.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/main.html"
+to = "/main-4/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/mariaisland.html"
+to = "/mariaisland-2/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/menu.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/mountfield.html"
+to = "/mountfield-2/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/nugent.html"
+to = "/nugent-2/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/p_1.html"
+to = "/cat_1/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_10.html"
+to = "/page_id_10/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_11.html"
+to = "/page_id_10/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_12.html"
+to = "/page_id_12/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_126.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_13.html"
+to = "/page_id_13/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_14.html"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_14_pg_1.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_14_pg_2.html"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_14_pg_3.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_14_pg_4.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_14_pg_5.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_27.html"
+to = "/page_id_27/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_3.html"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_4.html"
+to = "/page_id_4/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_5.html"
+to = "/page_id_5/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_62.html"
+to = "/page_id_62/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_65.html"
+to = "/page_id_65/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_68.html"
+to = "/page_id_68/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_7.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_79.html"
+to = "/page_id_79/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_8.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_87.html"
+to = "/page_id_87/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_9.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/page_id_94.html"
+to = "/page_id_94/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/pages/lightneasy_do_login.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/pages.html"
+to = "/pages/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/portarthur.html"
+to = "/portarthur-2/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/promo-group-2.html"
+to = "/promo-group-2/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/promo-group.html"
+to = "/promo-group/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/promotions/main.html"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/receptionvenues.html"
+to = "/receptionvenues-2/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/retail/bridge_books/main.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/retail/default.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/retail/granary/default.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/retail/granary/main.html"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/retail/granary/menu.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/retail/granary/order.html"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/retail/lark/default.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/retail/lark/main.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/retail/lark/menu.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/retail/lark/order.html"
+to = "/shops-and-galleries/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/retail/main.html"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/retail/unique/default.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/retail/unique/main.html"
+to = "/shops-and-galleries/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/retail/unique/menu.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/retail/unique/order.html"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/ambrose/main.html"
+to = "/main-2-24/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/default.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/ewenique/default.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/ewenique/main.html"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/ewenique/menu.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/ewenique/order.html"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/keepsakes/default.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/keepsakes/main.html"
+to = "/shops-and-galleries/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/keepsakes/menu.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/keepsakes/order.html"
+to = "/shops-and-galleries/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/main.html"
+to = "/main-2-27/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/mikador/main.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/teddies/default.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/teddies/main.html"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/teddies/menu.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/teddies/order.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/woodcraft/default.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/woodcraft/main.html"
+to = "/main-2-29/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/woodcraft/menu.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/woodcraft/order.html"
+to = "/shops-and-galleries/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/see---do.html"
+to = "/see-do/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/services.html"
+to = "/services-2/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/shop.html"
+to = "/shop/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/shopping.html"
+to = "/shopping-2/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/shops.html"
+to = "/shops/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/shsc/aboutus.html"
+to = "/community/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/shsc/contacts.html"
+to = "/community/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/shsc/history.html"
+to = "/community/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/shsc/introduction.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/shsc/links.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/shsc/sponsorship.html"
+to = "/community/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/shsc/summercup2000.html"
+to = "/community/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/shsc.html"
+to = "/community/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/sites/barracks.html"
+to = "/barracks-2/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/sites/campania_house.html"
+to = "/campania_house/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/sites/ewe_nique.html"
+to = "/ewe_nique/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/sites/kite_delights.html"
+to = "/kite_delights/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/sites/laurel_cottage.html"
+to = "/page_id_79/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/soundlighting.html"
+to = "/soundlighting-2/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/starandgarter/main.html"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/starandgarter.html"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/stay.html"
+to = "/stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/tasvineyards/welcome.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/thingstodo.html"
+to = "/thingstodo-2/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/vehiclehire.html"
+to = "/vehiclehire-2/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/video/index.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/video.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/vineyard.html"
+to = "/vineyard/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/vineyards.html"
+to = "/vineyards-2/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wedding_package/bookings.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wedding_package/moreinfo.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/weddings.html"
+to = "/weddings-2/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/whatson.html"
+to = "/whatson/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/where-to-eat.html"
+to = "/where-to-eat/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/widget/loadview_id_28912_ext_iframe.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wine.html"
+to = "/wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/index.php"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/."
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/business/1694/"
+to = "/business/top-quality-reinforcement-suppliers-reliable-providers-for-your-construction-needs/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/business/1685/"
+to = "/business/eco-friendly-solutions-understanding-and-utilising-waste-wood-efficiently/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/health/1679/"
+to = "/health/top-rated-sydney-plastic-surgeon-quality-cosmetic-surgery-services/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/auto/1718/"
+to = "/auto/affordable-truck-rentals-practical-solutions-for-all-your-hauling-needs/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/business/1555/"
+to = "/business/top-quality-furniture-store-in-wellington-stylish-affordable-home-furnishings/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/casino/1713/"
+to = "/casino/experience-world-class-betting-with-colossalbet-the-online-betting-game-changer/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/health/1707/"
+to = "/health/discover-holistic-healing-at-balwyn-chinese-medicine-leaders-in-traditional-chinese-medicine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/luxury/1545/"
+to = "/luxury/discover-exquisite-diamond-earrings-in-nz-timeless-luxury-elegance/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/home/1537/"
+to = "/home/sustainable-elegance-the-benefits-and-implementation-of-polished-concrete-floors/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/animals/1673/"
+to = "/animals/buy-high-quality-cat-scratch-posts-in-nz-best-new-zealand-cat-furniture/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wellness/1667/"
+to = "/wellness/boost-your-weight-loss-journey-the-ultimate-guide-to-nutritious-diet-shakes/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/business/1662/"
+to = "/business/boost-your-safety-at-night-with-high-quality-reflective-tape-the-ultimate-guide/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/health/1655/"
+to = "/health/unlocking-the-benefits-of-early-start-denver-model-esdm-for-children-with-autism/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/business/1700/"
+to = "/business/the-benefits-and-uses-of-refrigerated-containers-for-rent/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/travel/1485/"
+to = "/travel/4-tv-shows-that-depict-the-true-essence-of-the-rural-australian-countryside/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/luxury/1616/"
+to = "/luxury/stunning-diamond-engagement-rings-in-sydney-show-your-love-with-unforgettable-sparkle/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/business/1525/"
+to = "/business/top-rated-adelaide-painter-quality-residential-commercial-painting-services/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/business/1519/"
+to = "/business/discover-high-quality-camlock-fittings-for-secure-and-efficient-connections/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/business/1592/"
+to = "/business/discover-comprehensive-information-on-employee-sponsorship-visa-here/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/auto/1586/"
+to = "/auto/boost-your-ride-explore-the-latest-electric-bikes-and-their-features/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wellness/1580/"
+to = "/wellness/premium-botox-services-available-in-melbourne-cbd-for-youthful-rejuvenated-skin/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/business/1575/"
+to = "/business/boost-productivity-with-resilience-training-for-the-workplace-enhance-team-strength-and-agility/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/lifestyle/1568/"
+to = "/lifestyle/unleash-the-fun-a-comprehensive-guide-to-mini-golf-adventures/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/business/1561/"
+to = "/business/expert-cockroach-exterminator-services-say-goodbye-to-unwelcome-invaders/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/fashion/1505/"
+to = "/fashion/discover-the-latest-trends-in-bikini-bottoms-styles-sizes-comfort/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/food/1499/"
+to = "/food/premium-fruit-basket-delivery-services-in-sydney-australia/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/business/expert-partnership-shareholder-lawyers-in-sydney-secure-your-business-interests-today/"
+to = "/business/the-expert-partnership-shareholder-lawyers-in-sydney-secure-your-business-interests-today/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/home/elevate-your-dining-experience-with-these-top-rated-chairs-in-australia/"
+to = "/home/elevate-your-dining-experience-with-top-rated-chairs-in-australia/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/uncategorized/the-comprehensive-treatment-options-offered-by-orthodontist-toowoomba/"
+to = "/uncategorized/comprehensive-treatment-options-offered-by-orthodontist-toowoomba/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/health/discovering-exceptional-dental-care-in-west-brisbane/"
+to = "/health/discovering-exceptional-dental-care-west-brisbane/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/uncategorized/the-power-of-online-volunteer-management-software/"
+to = "/uncategorized/power-of-online-volunteer-management-software/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/uncategorized/the-crucial-role-of-a-holiday-property-manager-in-achieving-success/"
+to = "/uncategorized/crucial-role-of-a-holiday-property-manager-in-achieving-success/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/news/how-to-pick-a-good-photographer-in-adelaide-australia/"
+to = "/news/how-to-pick-a-good-photographer-in-hobart-australia/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/"
+to = "/zh/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/news/"
+to = "/blog/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/index.html"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/visit/"
+to = "/plan-your-visit/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/12/image-3.png"
+to = "/wp-content/uploads/2025/12/image-3-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/12/image-2.png"
+to = "/wp-content/uploads/2025/12/image-2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/10/image-2.png"
+to = "/wp-content/uploads/2025/10/image-2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/10/image-3.png"
+to = "/wp-content/uploads/2025/10/image-3-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/10/image.png"
+to = "/wp-content/uploads/2025/10/image-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/10/image-1.png"
+to = "/wp-content/uploads/2025/10/image-1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image2-26.png"
+to = "/wp-content/uploads/2024/07/image2-26-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image1-26.png"
+to = "/wp-content/uploads/2024/07/image1-26-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/01/image2-2.png"
+to = "/wp-content/uploads/2025/01/image2-2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/12/AD_4nXczqeMmhhTA05Rg3kw_wGnlLxb60u4VgqDMI7YFwPbZGnC0sWFwmFbqT2TWfaC7gDzh8hql4eynNhGGC9WK3afm9-XAh-gq3ffcmPnR3TshjVsyAppR3Rqaxs7aGIhfVGORoO9wdA.png"
+to = "/wp-content/uploads/2024/12/AD_4nXczqeMmhhTA05Rg3kw_wGnlLxb60u4VgqDMI7YFwPbZGnC0sWFwmFbqT2TWfaC7gDzh8hql4eynNhGGC9WK3afm9-XAh-gq3ffcmPnR3TshjVsyAppR3Rqaxs7aGIhfVGORoO9wdA-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/12/ad_4nxczqemmhhta05rg3kw_wgnllxb60u4vgqdmi7yfwpbzgnc0swfwmfbqt2twfac7gdzh8hql4eynnhggc9wk3afm9-xah-gq3ffcmpnr3tshjvsyappr3rqaxs7agihfvgoroo9wda.png"
+to = "/wp-content/uploads/2024/12/AD_4nXczqeMmhhTA05Rg3kw_wGnlLxb60u4VgqDMI7YFwPbZGnC0sWFwmFbqT2TWfaC7gDzh8hql4eynNhGGC9WK3afm9-XAh-gq3ffcmPnR3TshjVsyAppR3Rqaxs7aGIhfVGORoO9wdA-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2026/05/image-3.png"
+to = "/wp-content/uploads/2026/05/image-3-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2026/05/image-2.png"
+to = "/wp-content/uploads/2026/05/image-2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2026/05/image-1.png"
+to = "/wp-content/uploads/2026/05/image-1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2026/05/image.png"
+to = "/wp-content/uploads/2026/05/image-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2026/01/image-10.png"
+to = "/wp-content/uploads/2026/01/image-10-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2026/01/image-11.png"
+to = "/wp-content/uploads/2026/01/image-11-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2026/01/image-2.png"
+to = "/wp-content/uploads/2026/01/image-2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2026/01/image-3.png"
+to = "/wp-content/uploads/2026/01/image-3-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2026/04/image.png"
+to = "/wp-content/uploads/2026/04/image-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/12/AD_4nXfG0L42eZcpiiwjBBso-DLIAkavx9acplSjnzmYwjNxp9c391x2FsPju-3ng1BQBOYmfgAb5vYdqBIq2L6c5AUMWEpKw50bGDUdEnACYkq0cTXyIGW3tOvz5hnjkMzOtIy8sg2A.png"
+to = "/wp-content/uploads/2024/12/AD_4nXfG0L42eZcpiiwjBBso-DLIAkavx9acplSjnzmYwjNxp9c391x2FsPju-3ng1BQBOYmfgAb5vYdqBIq2L6c5AUMWEpKw50bGDUdEnACYkq0cTXyIGW3tOvz5hnjkMzOtIy8sg2A-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/12/ad_4nxfg0l42ezcpiiwjbbso-dliakavx9acplsjnzmywjnxp9c391x2fspju-3ng1bqboymfgab5vydqbiq2l6c5aumwepkw50bgdudenacykq0ctxyigw3tovz5hnjkmzotiy8sg2a.png"
+to = "/wp-content/uploads/2024/12/AD_4nXfG0L42eZcpiiwjBBso-DLIAkavx9acplSjnzmYwjNxp9c391x2FsPju-3ng1BQBOYmfgAb5vYdqBIq2L6c5AUMWEpKw50bGDUdEnACYkq0cTXyIGW3tOvz5hnjkMzOtIy8sg2A-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/10/image.png"
+to = "/wp-content/uploads/2024/10/image-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/10/image-1.png"
+to = "/wp-content/uploads/2024/10/image-1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image1-32.png"
+to = "/wp-content/uploads/2024/09/image1-32-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image2-33.png"
+to = "/wp-content/uploads/2024/09/image2-33-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2026/03/image-9.png"
+to = "/wp-content/uploads/2026/03/image-9-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2026/03/image-8.png"
+to = "/wp-content/uploads/2026/03/image-8-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/12/image-5.png"
+to = "/wp-content/uploads/2025/12/image-5-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image1-1.png"
+to = "/wp-content/uploads/2024/09/image1-1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image2-1.png"
+to = "/wp-content/uploads/2024/09/image2-1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image2-15.png"
+to = "/wp-content/uploads/2024/07/image2-15-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image1-15.png"
+to = "/wp-content/uploads/2024/07/image1-15-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2026/01/image-6.png"
+to = "/wp-content/uploads/2026/01/image-6-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2026/01/image-7.png"
+to = "/wp-content/uploads/2026/01/image-7-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2026/01/image-9.png"
+to = "/wp-content/uploads/2026/01/image-9-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/09/image.png"
+to = "/wp-content/uploads/2025/09/image-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/09/image-1.png"
+to = "/wp-content/uploads/2025/09/image-1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2026/03/image-2.png"
+to = "/wp-content/uploads/2026/03/image-2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2026/03/image-3.png"
+to = "/wp-content/uploads/2026/03/image-3-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/08/image1-12.png"
+to = "/wp-content/uploads/2024/08/image1-12-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/08/image2-12.png"
+to = "/wp-content/uploads/2024/08/image2-12-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image1-13.png"
+to = "/wp-content/uploads/2024/09/image1-13-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image2-13.png"
+to = "/wp-content/uploads/2024/09/image2-13-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image2-22.png"
+to = "/wp-content/uploads/2024/07/image2-22-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image1-22.png"
+to = "/wp-content/uploads/2024/07/image1-22-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2026/03/image-1.png"
+to = "/wp-content/uploads/2026/03/image-1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2026/03/image.png"
+to = "/wp-content/uploads/2026/03/image-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/01/image1-2.png"
+to = "/wp-content/uploads/2025/01/image1-2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/11/AD_4nXeiB0oQGglvAKcWd9ILoFS6TjgdB4zJHAS7DbK5luvsSqlslmm5H1LzLxngU7gauJvGq-Aw9DtYhguY8G-fPnwRSxQ6RNhYh4FXhdLBLBnzV4RdWeslFaSXtfBvdDHMhzKlixWDhQ.png"
+to = "/wp-content/uploads/2024/11/AD_4nXeiB0oQGglvAKcWd9ILoFS6TjgdB4zJHAS7DbK5luvsSqlslmm5H1LzLxngU7gauJvGq-Aw9DtYhguY8G-fPnwRSxQ6RNhYh4FXhdLBLBnzV4RdWeslFaSXtfBvdDHMhzKlixWDhQ-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/11/ad_4nxeib0oqgglvakcwd9ilofs6tjgdb4zjhas7dbk5luvssqlslmm5h1lzlxngu7gaujvgq-aw9dtyhguy8g-fpnwrsxq6rnhyh4fxhdlblbnzv4rdweslfasxtfbvddhmhzklixwdhq.png"
+to = "/wp-content/uploads/2024/11/AD_4nXeiB0oQGglvAKcWd9ILoFS6TjgdB4zJHAS7DbK5luvsSqlslmm5H1LzLxngU7gauJvGq-Aw9DtYhguY8G-fPnwRSxQ6RNhYh4FXhdLBLBnzV4RdWeslFaSXtfBvdDHMhzKlixWDhQ-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/10/image2.png"
+to = "/wp-content/uploads/2024/10/image2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/10/image1.png"
+to = "/wp-content/uploads/2024/10/image1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2026/01/image-5.png"
+to = "/wp-content/uploads/2026/01/image-5-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/09/image-3.png"
+to = "/wp-content/uploads/2025/09/image-3-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/09/image-2.png"
+to = "/wp-content/uploads/2025/09/image-2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/07/AD_4nXcjYkK2VErIEvGTvW_M5rPDI0CaKfnb5ipgTpKJ8JSaKn5awLVZ0fkpUJtYsamfXsejw1OQ9LQbsyiDHSqR-dXHaxGkj7WnvoJoPIPEvpdNOSgskxphRmg9g_icxk8M10m30TyndQ.png"
+to = "/wp-content/uploads/2025/07/AD_4nXcjYkK2VErIEvGTvW_M5rPDI0CaKfnb5ipgTpKJ8JSaKn5awLVZ0fkpUJtYsamfXsejw1OQ9LQbsyiDHSqR-dXHaxGkj7WnvoJoPIPEvpdNOSgskxphRmg9g_icxk8M10m30TyndQ-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/07/ad_4nxcjykk2verievgtvw_m5rpdi0cakfnb5ipgtpkj8jsakn5awlvz0fkpujtysamfxsejw1oq9lqbsyidhsqr-dxhaxgkj7wnvojopipevpdnosgskxphrmg9g_icxk8m10m30tyndq.png"
+to = "/wp-content/uploads/2025/07/AD_4nXcjYkK2VErIEvGTvW_M5rPDI0CaKfnb5ipgTpKJ8JSaKn5awLVZ0fkpUJtYsamfXsejw1OQ9LQbsyiDHSqR-dXHaxGkj7WnvoJoPIPEvpdNOSgskxphRmg9g_icxk8M10m30TyndQ-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/07/AD_4nXc6BoJV25F-NsDayjentMk0NKPAKuUHLcaYPSUlyVQxNUiu1fuMsfpg_0EF38dpL-ICuWhIisksqwW62hBqtF_KZsKWR3iO-XEpVD0GnuvnWUOsDEMRPEBEp_hCizFpVZFfMgABVA.png"
+to = "/wp-content/uploads/2025/07/AD_4nXc6BoJV25F-NsDayjentMk0NKPAKuUHLcaYPSUlyVQxNUiu1fuMsfpg_0EF38dpL-ICuWhIisksqwW62hBqtF_KZsKWR3iO-XEpVD0GnuvnWUOsDEMRPEBEp_hCizFpVZFfMgABVA-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/07/ad_4nxc6bojv25f-nsdayjentmk0nkpakuuhlcaypsulyvqxnuiu1fumsfpg_0ef38dpl-icuwhiisksqww62hbqtf_kzskwr3io-xepvd0gnuvnwuosdemrpebep_hcizfpvzffmgabva.png"
+to = "/wp-content/uploads/2025/07/AD_4nXc6BoJV25F-NsDayjentMk0NKPAKuUHLcaYPSUlyVQxNUiu1fuMsfpg_0EF38dpL-ICuWhIisksqwW62hBqtF_KZsKWR3iO-XEpVD0GnuvnWUOsDEMRPEBEp_hCizFpVZFfMgABVA-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/02/image2-e1740057607633.png"
+to = "/wp-content/uploads/2025/02/image2-e1740057607633-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/01/AD_4nXdXT4bEbJiG5lQedPvtwv4D_oecP0ZJHZh2Ol3-1HWRr5HqzY3wzdEznxDiCUxS-XE1d7BZvUvl-En4XaoXL8e-0H9ge6nkpIouqpw7Vnhxsku2BJro0yvhlq0KblSlqcZsFprfag.png"
+to = "/wp-content/uploads/2025/01/AD_4nXdXT4bEbJiG5lQedPvtwv4D_oecP0ZJHZh2Ol3-1HWRr5HqzY3wzdEznxDiCUxS-XE1d7BZvUvl-En4XaoXL8e-0H9ge6nkpIouqpw7Vnhxsku2BJro0yvhlq0KblSlqcZsFprfag-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/01/ad_4nxdxt4bebjig5lqedpvtwv4d_oecp0zjhzh2ol3-1hwrr5hqzy3wzdeznxdicuxs-xe1d7bzvuvl-en4xaoxl8e-0h9ge6nkpiouqpw7vnhxsku2bjro0yvhlq0kblslqczsfprfag.png"
+to = "/wp-content/uploads/2025/01/AD_4nXdXT4bEbJiG5lQedPvtwv4D_oecP0ZJHZh2Ol3-1HWRr5HqzY3wzdEznxDiCUxS-XE1d7BZvUvl-En4XaoXL8e-0H9ge6nkpIouqpw7Vnhxsku2BJro0yvhlq0KblSlqcZsFprfag-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/12/image-1.png"
+to = "/wp-content/uploads/2025/12/image-1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/11/image-4.png"
+to = "/wp-content/uploads/2025/11/image-4-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/11/image-5.png"
+to = "/wp-content/uploads/2025/11/image-5-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/11/image-2.png"
+to = "/wp-content/uploads/2025/11/image-2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/11/image-3.png"
+to = "/wp-content/uploads/2025/11/image-3-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/11/image.png"
+to = "/wp-content/uploads/2025/11/image-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/11/image-1.png"
+to = "/wp-content/uploads/2025/11/image-1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/09/image-5.png"
+to = "/wp-content/uploads/2025/09/image-5-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/09/image-4.png"
+to = "/wp-content/uploads/2025/09/image-4-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image1-31.png"
+to = "/wp-content/uploads/2024/09/image1-31-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image2-32.png"
+to = "/wp-content/uploads/2024/09/image2-32-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/07/AD_4nXdRyIhJaRTU6zyW6pldAux3dM2buuXh9klshByrxYtu4kTzUfed7Pv-fIzB4zMLvIdsYrcJbKtWjez_MQfBck2Uath-oHY89nG9anJO016OJJVS3NhixdAyb8u8KjZLQD_NOCpQfA.png"
+to = "/wp-content/uploads/2025/07/AD_4nXdRyIhJaRTU6zyW6pldAux3dM2buuXh9klshByrxYtu4kTzUfed7Pv-fIzB4zMLvIdsYrcJbKtWjez_MQfBck2Uath-oHY89nG9anJO016OJJVS3NhixdAyb8u8KjZLQD_NOCpQfA-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/07/ad_4nxdryihjartu6zyw6pldaux3dm2buuxh9klshbyrxytu4ktzufed7pv-fizb4zmlvidsyrcjbktwjez_mqfbck2uath-ohy89ng9anjo016ojjvs3nhixdayb8u8kjzlqd_nocpqfa.png"
+to = "/wp-content/uploads/2025/07/AD_4nXdRyIhJaRTU6zyW6pldAux3dM2buuXh9klshByrxYtu4kTzUfed7Pv-fIzB4zMLvIdsYrcJbKtWjez_MQfBck2Uath-oHY89nG9anJO016OJJVS3NhixdAyb8u8KjZLQD_NOCpQfA-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/07/AD_4nXfa2qTMJNlVwaEc90UUy62XIUfvZGFLtPpPHhWWB7cxYPp9eWhlcIv0NahrwYjsigAc71yQpMGW027AeG0zErz1yyNXDw7T667duEpgJNhxb6z5Ab-sRJ1UZKe2onDOqrciPGNvyg.png"
+to = "/wp-content/uploads/2025/07/AD_4nXfa2qTMJNlVwaEc90UUy62XIUfvZGFLtPpPHhWWB7cxYPp9eWhlcIv0NahrwYjsigAc71yQpMGW027AeG0zErz1yyNXDw7T667duEpgJNhxb6z5Ab-sRJ1UZKe2onDOqrciPGNvyg-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/07/ad_4nxfa2qtmjnlvwaec90uuy62xiufvzgfltppphhwwb7cxypp9ewhlciv0nahrwyjsigac71yqpmgw027aeg0zerz1yynxdw7t667duepgjnhxb6z5ab-srj1uzke2ondoqrcipgnvyg.png"
+to = "/wp-content/uploads/2025/07/AD_4nXfa2qTMJNlVwaEc90UUy62XIUfvZGFLtPpPHhWWB7cxYPp9eWhlcIv0NahrwYjsigAc71yQpMGW027AeG0zErz1yyNXDw7T667duEpgJNhxb6z5Ab-sRJ1UZKe2onDOqrciPGNvyg-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/07/AD_4nXfrAdJ4QLawlrT3m7TllkhGwqhXm-adu3R0YPtVgL7EjmtFzR5M9mI0RNIs0kboLgUNk7p0v8ScqyhYhzlHeRI6VQ3QPV5L4PCD7e7aXs5Z4CW0xwHkuhHMRA1ejR0G-lq60RcEZQ.png"
+to = "/wp-content/uploads/2025/07/AD_4nXfrAdJ4QLawlrT3m7TllkhGwqhXm-adu3R0YPtVgL7EjmtFzR5M9mI0RNIs0kboLgUNk7p0v8ScqyhYhzlHeRI6VQ3QPV5L4PCD7e7aXs5Z4CW0xwHkuhHMRA1ejR0G-lq60RcEZQ-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/07/ad_4nxfradj4qlawlrt3m7tllkhgwqhxm-adu3r0yptvgl7ejmtfzr5m9mi0rnis0kbolgunk7p0v8scqyhyhzlheri6vq3qpv5l4pcd7e7axs5z4cw0xwhkuhhmra1ejr0g-lq60rcezq.png"
+to = "/wp-content/uploads/2025/07/AD_4nXfrAdJ4QLawlrT3m7TllkhGwqhXm-adu3R0YPtVgL7EjmtFzR5M9mI0RNIs0kboLgUNk7p0v8ScqyhYhzlHeRI6VQ3QPV5L4PCD7e7aXs5Z4CW0xwHkuhHMRA1ejR0G-lq60RcEZQ-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/02/image2-2.png"
+to = "/wp-content/uploads/2025/02/image2-2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/01/AD_4nXeWQFWNUE4bPl2HN5QgRkcRb1z2bm_FcUh_i2_31IQH4JL3aaGF3LQ31t61rDYNXVl797uMi7vAtOwe0-yrSMRWJLQOInkg25TnE4KVa2T1hfOU-NynksR_zVpgZ9wzr8MydfaU.png"
+to = "/wp-content/uploads/2025/01/AD_4nXeWQFWNUE4bPl2HN5QgRkcRb1z2bm_FcUh_i2_31IQH4JL3aaGF3LQ31t61rDYNXVl797uMi7vAtOwe0-yrSMRWJLQOInkg25TnE4KVa2T1hfOU-NynksR_zVpgZ9wzr8MydfaU-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/01/ad_4nxewqfwnue4bpl2hn5qgrkcrb1z2bm_fcuh_i2_31iqh4jl3aagf3lq31t61rdynxvl797umi7vatowe0-yrsmrwjlqoinkg25tne4kva2t1hfou-nynksr_zvpgz9wzr8mydfau.png"
+to = "/wp-content/uploads/2025/01/AD_4nXeWQFWNUE4bPl2HN5QgRkcRb1z2bm_FcUh_i2_31IQH4JL3aaGF3LQ31t61rDYNXVl797uMi7vAtOwe0-yrSMRWJLQOInkg25TnE4KVa2T1hfOU-NynksR_zVpgZ9wzr8MydfaU-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/01/AD_4nXc-GqOmYL6taQBy8Z3oECHRLOgln2WgY30jdTvDtxV-63EQS8Vlz_orRB3EPQN4PiBC1M4oT_jU0xeDmK98xAPgKsfRE9QoHTLF581KiR8XWojN6kROFFK415X-t5jtO8EuL6MddA.png"
+to = "/wp-content/uploads/2025/01/AD_4nXc-GqOmYL6taQBy8Z3oECHRLOgln2WgY30jdTvDtxV-63EQS8Vlz_orRB3EPQN4PiBC1M4oT_jU0xeDmK98xAPgKsfRE9QoHTLF581KiR8XWojN6kROFFK415X-t5jtO8EuL6MddA-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/01/ad_4nxc-gqomyl6taqby8z3oechrlogln2wgy30jdtvdtxv-63eqs8vlz_orrb3epqn4pibc1m4ot_ju0xedmk98xapgksfre9qohtlf581kir8xwojn6kroffk415x-t5jto8eul6mdda.png"
+to = "/wp-content/uploads/2025/01/AD_4nXc-GqOmYL6taQBy8Z3oECHRLOgln2WgY30jdTvDtxV-63EQS8Vlz_orRB3EPQN4PiBC1M4oT_jU0xeDmK98xAPgKsfRE9QoHTLF581KiR8XWojN6kROFFK415X-t5jtO8EuL6MddA-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/01/AD_4nXdh-brnG0kFIPf0-qcFFvb3yBi4A1t6obttcQGTHjtMmve53vHC9Jz1P4nagWemyB3vkrk58mkSxxaAVfH10jPZewa1Q3uSbh2JRWeNcioLB1FeiCipX00vPtH_9KGFxz1frMpqQw.png"
+to = "/wp-content/uploads/2025/01/AD_4nXdh-brnG0kFIPf0-qcFFvb3yBi4A1t6obttcQGTHjtMmve53vHC9Jz1P4nagWemyB3vkrk58mkSxxaAVfH10jPZewa1Q3uSbh2JRWeNcioLB1FeiCipX00vPtH_9KGFxz1frMpqQw-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/01/ad_4nxdh-brng0kfipf0-qcffvb3ybi4a1t6obttcqgthjtmmve53vhc9jz1p4nagwemyb3vkrk58mksxxaavfh10jpzewa1q3usbh2jrwenciolb1feicipx00vpth_9kgfxz1frmpqqw.png"
+to = "/wp-content/uploads/2025/01/AD_4nXdh-brnG0kFIPf0-qcFFvb3yBi4A1t6obttcQGTHjtMmve53vHC9Jz1P4nagWemyB3vkrk58mkSxxaAVfH10jPZewa1Q3uSbh2JRWeNcioLB1FeiCipX00vPtH_9KGFxz1frMpqQw-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/01/image2-3.png"
+to = "/wp-content/uploads/2025/01/image2-3-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/08/image1-9.png"
+to = "/wp-content/uploads/2024/08/image1-9-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/08/image2-9.png"
+to = "/wp-content/uploads/2024/08/image2-9-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/09/image1-4.png"
+to = "/wp-content/uploads/2023/09/image1-4-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/09/image2-4.png"
+to = "/wp-content/uploads/2023/09/image2-4-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/07/image1-7.png"
+to = "/wp-content/uploads/2023/07/image1-7-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2025/01/image1.png"
+to = "/wp-content/uploads/2025/01/image1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/11/AD_4nXeP16QQi0-2q5Ts8nBQEj2DY8Wq9gZgl5WJIYUrQnMbpSiG3i_KZdDdq48JnDASTMYuiMM-p0chPjPajRe4NYtqiL6N-SuTqVkh-oI4LEIqbdWQ-ojLXHDEodFNSXhlPxgFUj9pg.png"
+to = "/wp-content/uploads/2024/11/AD_4nXeP16QQi0-2q5Ts8nBQEj2DY8Wq9gZgl5WJIYUrQnMbpSiG3i_KZdDdq48JnDASTMYuiMM-p0chPjPajRe4NYtqiL6N-SuTqVkh-oI4LEIqbdWQ-ojLXHDEodFNSXhlPxgFUj9pg-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/11/ad_4nxep16qqi0-2q5ts8nbqej2dy8wq9gzgl5wjiyurqnmbpsig3i_kzdddq48jndastmyuimm-p0chpjpajre4nytqil6n-sutqvkh-oi4leiqbdwq-ojlxhdeodfnsxhlpxgfuj9pg.png"
+to = "/wp-content/uploads/2024/11/AD_4nXeP16QQi0-2q5Ts8nBQEj2DY8Wq9gZgl5WJIYUrQnMbpSiG3i_KZdDdq48JnDASTMYuiMM-p0chPjPajRe4NYtqiL6N-SuTqVkh-oI4LEIqbdWQ-ojLXHDEodFNSXhlPxgFUj9pg-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/10/AD_4nXdJCWMcb44tJR-ZkiGiGP1h1MyYVN-G9_7tiSnEvhlygB2reZbJwIvOAz9uRHTxvLsBsr_OKdSkTFICp5Bnu3bvxq3rm7tfAnbVIYaQk5Kwzh6qTMjuAvDE_7Is4_J_6fH99flu.png"
+to = "/wp-content/uploads/2024/10/AD_4nXdJCWMcb44tJR-ZkiGiGP1h1MyYVN-G9_7tiSnEvhlygB2reZbJwIvOAz9uRHTxvLsBsr_OKdSkTFICp5Bnu3bvxq3rm7tfAnbVIYaQk5Kwzh6qTMjuAvDE_7Is4_J_6fH99flu-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/10/ad_4nxdjcwmcb44tjr-zkigigp1h1myyvn-g9_7tisnevhlygb2rezbjwivoaz9urhtxvlsbsr_okdsktficp5bnu3bvxq3rm7tfanbviyaqk5kwzh6qtmjuavde_7is4_j_6fh99flu.png"
+to = "/wp-content/uploads/2024/10/AD_4nXdJCWMcb44tJR-ZkiGiGP1h1MyYVN-G9_7tiSnEvhlygB2reZbJwIvOAz9uRHTxvLsBsr_OKdSkTFICp5Bnu3bvxq3rm7tfAnbVIYaQk5Kwzh6qTMjuAvDE_7Is4_J_6fH99flu-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/10/image-2.png"
+to = "/wp-content/uploads/2024/10/image-2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/10/image-4.png"
+to = "/wp-content/uploads/2024/10/image-4-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/10/image-3.png"
+to = "/wp-content/uploads/2024/10/image-3-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image1-28.png"
+to = "/wp-content/uploads/2024/09/image1-28-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image2-29.png"
+to = "/wp-content/uploads/2024/09/image2-29-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image1-27-e1726535158957.png"
+to = "/wp-content/uploads/2024/09/image1-27-e1726535158957-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image1-26.png"
+to = "/wp-content/uploads/2024/09/image1-26-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image2-27.png"
+to = "/wp-content/uploads/2024/09/image2-27-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image2-11.png"
+to = "/wp-content/uploads/2024/09/image2-11-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image1-11.png"
+to = "/wp-content/uploads/2024/09/image1-11-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image1-10.png"
+to = "/wp-content/uploads/2024/09/image1-10-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image2-10.png"
+to = "/wp-content/uploads/2024/09/image2-10-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image2-31.png"
+to = "/wp-content/uploads/2024/09/image2-31-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image1-30.png"
+to = "/wp-content/uploads/2024/09/image1-30-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image2-9.png"
+to = "/wp-content/uploads/2024/09/image2-9-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image1-9.png"
+to = "/wp-content/uploads/2024/09/image1-9-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image1-8-e1727317720918.png"
+to = "/wp-content/uploads/2024/09/image1-8-e1727317720918-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image2-8.png"
+to = "/wp-content/uploads/2024/09/image2-8-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image1-24.png"
+to = "/wp-content/uploads/2024/09/image1-24-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image2-15.png"
+to = "/wp-content/uploads/2024/09/image2-15-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image1-15.png"
+to = "/wp-content/uploads/2024/09/image1-15-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image2-30.png"
+to = "/wp-content/uploads/2024/09/image2-30-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image1.png"
+to = "/wp-content/uploads/2024/09/image1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image2.png"
+to = "/wp-content/uploads/2024/09/image2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/08/image1-14.png"
+to = "/wp-content/uploads/2024/08/image1-14-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/08/image2-14.png"
+to = "/wp-content/uploads/2024/08/image2-14-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image1-7.png"
+to = "/wp-content/uploads/2024/09/image1-7-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image2-7.png"
+to = "/wp-content/uploads/2024/09/image2-7-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image1-6.png"
+to = "/wp-content/uploads/2024/09/image1-6-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image1-5.png"
+to = "/wp-content/uploads/2024/09/image1-5-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image2-5.png"
+to = "/wp-content/uploads/2024/09/image2-5-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/08/image2-11.png"
+to = "/wp-content/uploads/2024/08/image2-11-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/08/image2-8.png"
+to = "/wp-content/uploads/2024/08/image2-8-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image2-3.png"
+to = "/wp-content/uploads/2024/09/image2-3-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image1-3.png"
+to = "/wp-content/uploads/2024/09/image1-3-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image2-5.png"
+to = "/wp-content/uploads/2024/07/image2-5-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/08/image1-6.png"
+to = "/wp-content/uploads/2024/08/image1-6-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/08/image2-6.png"
+to = "/wp-content/uploads/2024/08/image2-6-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image1-19.png"
+to = "/wp-content/uploads/2024/09/image1-19-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image2-19.png"
+to = "/wp-content/uploads/2024/09/image2-19-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image1-18.png"
+to = "/wp-content/uploads/2024/09/image1-18-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image2-18.png"
+to = "/wp-content/uploads/2024/09/image2-18-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image2-17.png"
+to = "/wp-content/uploads/2024/09/image2-17-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image2-16.png"
+to = "/wp-content/uploads/2024/09/image2-16-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image1-16.png"
+to = "/wp-content/uploads/2024/09/image1-16-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/08/image1-4.png"
+to = "/wp-content/uploads/2024/08/image1-4-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/08/image2-4.png"
+to = "/wp-content/uploads/2024/08/image2-4-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image1-14.png"
+to = "/wp-content/uploads/2024/09/image1-14-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image2-14.png"
+to = "/wp-content/uploads/2024/09/image2-14-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/08/image.png"
+to = "/wp-content/uploads/2024/08/image-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/08/image2-3.png"
+to = "/wp-content/uploads/2024/08/image2-3-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/08/image1-3.png"
+to = "/wp-content/uploads/2024/08/image1-3-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image1-4.png"
+to = "/wp-content/uploads/2024/09/image1-4-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/09/image2-2.png"
+to = "/wp-content/uploads/2024/09/image2-2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/06/image2-1.png"
+to = "/wp-content/uploads/2024/06/image2-1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/06/image1-1.png"
+to = "/wp-content/uploads/2024/06/image1-1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/05/image1-5.png"
+to = "/wp-content/uploads/2024/05/image1-5-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/05/image2-5.png"
+to = "/wp-content/uploads/2024/05/image2-5-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/06/image1.png"
+to = "/wp-content/uploads/2024/06/image1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/06/image2.png"
+to = "/wp-content/uploads/2024/06/image2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image1-27-e1721977167794.png"
+to = "/wp-content/uploads/2024/07/image1-27-e1721977167794-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/08/image2-10.png"
+to = "/wp-content/uploads/2024/08/image2-10-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/08/image1-10.png"
+to = "/wp-content/uploads/2024/08/image1-10-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/08/image1.png"
+to = "/wp-content/uploads/2024/08/image1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/08/image2.png"
+to = "/wp-content/uploads/2024/08/image2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/08/image2-5.png"
+to = "/wp-content/uploads/2024/08/image2-5-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/08/image1-5.png"
+to = "/wp-content/uploads/2024/08/image1-5-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/08/image2-1.png"
+to = "/wp-content/uploads/2024/08/image2-1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/08/image1-1.png"
+to = "/wp-content/uploads/2024/08/image1-1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image1-29.png"
+to = "/wp-content/uploads/2024/07/image1-29-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image2-29.png"
+to = "/wp-content/uploads/2024/07/image2-29-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image2-28-e1722396667905.png"
+to = "/wp-content/uploads/2024/07/image2-28-e1722396667905-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image2-27.png"
+to = "/wp-content/uploads/2024/07/image2-27-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/06/image1-17.png"
+to = "/wp-content/uploads/2024/06/image1-17-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/08/image1-15.png"
+to = "/wp-content/uploads/2024/08/image1-15-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/08/image2-15.png"
+to = "/wp-content/uploads/2024/08/image2-15-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image1-23.png"
+to = "/wp-content/uploads/2024/07/image1-23-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image2-23.png"
+to = "/wp-content/uploads/2024/07/image2-23-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image2-20.png"
+to = "/wp-content/uploads/2024/07/image2-20-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image1-20.png"
+to = "/wp-content/uploads/2024/07/image1-20-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image1-18-e1735011474167.png"
+to = "/wp-content/uploads/2024/07/image1-18-e1735011474167-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image2-18.png"
+to = "/wp-content/uploads/2024/07/image2-18-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image2-17.png"
+to = "/wp-content/uploads/2024/07/image2-17-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image1-17.png"
+to = "/wp-content/uploads/2024/07/image1-17-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image2-16.png"
+to = "/wp-content/uploads/2024/07/image2-16-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image1-14.png"
+to = "/wp-content/uploads/2024/07/image1-14-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image2-14.png"
+to = "/wp-content/uploads/2024/07/image2-14-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image1-13.png"
+to = "/wp-content/uploads/2024/07/image1-13-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image2-13.png"
+to = "/wp-content/uploads/2024/07/image2-13-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image1-12.png"
+to = "/wp-content/uploads/2024/07/image1-12-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image2-12.png"
+to = "/wp-content/uploads/2024/07/image2-12-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image2-11.png"
+to = "/wp-content/uploads/2024/07/image2-11-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image1-11.png"
+to = "/wp-content/uploads/2024/07/image1-11-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image1-10.png"
+to = "/wp-content/uploads/2024/07/image1-10-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image2-10.png"
+to = "/wp-content/uploads/2024/07/image2-10-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image1-9.png"
+to = "/wp-content/uploads/2024/07/image1-9-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image2-9.png"
+to = "/wp-content/uploads/2024/07/image2-9-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image2-8.png"
+to = "/wp-content/uploads/2024/07/image2-8-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image1-7.png"
+to = "/wp-content/uploads/2024/07/image1-7-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image1-6.png"
+to = "/wp-content/uploads/2024/07/image1-6-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image2-6.png"
+to = "/wp-content/uploads/2024/07/image2-6-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image1-4.png"
+to = "/wp-content/uploads/2024/07/image1-4-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image2-4.png"
+to = "/wp-content/uploads/2024/07/image2-4-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/06/image1-15.png"
+to = "/wp-content/uploads/2024/06/image1-15-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/06/image2-13.png"
+to = "/wp-content/uploads/2024/06/image2-13-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/06/image2-12.png"
+to = "/wp-content/uploads/2024/06/image2-12-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/06/image1-14.png"
+to = "/wp-content/uploads/2024/06/image1-14-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/10/image1-4.png"
+to = "/wp-content/uploads/2023/10/image1-4-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/10/image2-4.png"
+to = "/wp-content/uploads/2023/10/image2-4-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/08/image2-4.png"
+to = "/wp-content/uploads/2023/08/image2-4-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/08/image1-5.png"
+to = "/wp-content/uploads/2023/08/image1-5-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image1-25.png"
+to = "/wp-content/uploads/2024/07/image1-25-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/07/image2-25.png"
+to = "/wp-content/uploads/2024/07/image2-25-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/06/image2-11.png"
+to = "/wp-content/uploads/2024/06/image2-11-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/06/image1-12.png"
+to = "/wp-content/uploads/2024/06/image1-12-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/06/image1-11.png"
+to = "/wp-content/uploads/2024/06/image1-11-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/06/image2-10.png"
+to = "/wp-content/uploads/2024/06/image2-10-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/06/image2-9.png"
+to = "/wp-content/uploads/2024/06/image2-9-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/06/image1-10.png"
+to = "/wp-content/uploads/2024/06/image1-10-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/06/image1-9.png"
+to = "/wp-content/uploads/2024/06/image1-9-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/06/image2-8.png"
+to = "/wp-content/uploads/2024/06/image2-8-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/05/image1-4.png"
+to = "/wp-content/uploads/2024/05/image1-4-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/05/image2-4.png"
+to = "/wp-content/uploads/2024/05/image2-4-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/06/image1-8.png"
+to = "/wp-content/uploads/2024/06/image1-8-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/06/image2-7.png"
+to = "/wp-content/uploads/2024/06/image2-7-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/06/image1-7.png"
+to = "/wp-content/uploads/2024/06/image1-7-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/06/image2-6.png"
+to = "/wp-content/uploads/2024/06/image2-6-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/06/image2-5.png"
+to = "/wp-content/uploads/2024/06/image2-5-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/06/image2-4.png"
+to = "/wp-content/uploads/2024/06/image2-4-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/06/image1-5.png"
+to = "/wp-content/uploads/2024/06/image1-5-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/06/image1-3.png"
+to = "/wp-content/uploads/2024/06/image1-3-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/05/image2-2.png"
+to = "/wp-content/uploads/2024/05/image2-2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/05/image2-1.png"
+to = "/wp-content/uploads/2024/05/image2-1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/05/image1-1.png"
+to = "/wp-content/uploads/2024/05/image1-1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/05/image2.png"
+to = "/wp-content/uploads/2024/05/image2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/05/image1.png"
+to = "/wp-content/uploads/2024/05/image1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/01/image2-11.png"
+to = "/wp-content/uploads/2024/01/image2-11-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/01/image2-10.png"
+to = "/wp-content/uploads/2024/01/image2-10-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/01/image1-7.png"
+to = "/wp-content/uploads/2024/01/image1-7-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/01/image2-9.png"
+to = "/wp-content/uploads/2024/01/image2-9-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/01/image2-8.png"
+to = "/wp-content/uploads/2024/01/image2-8-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/01/image1-6.png"
+to = "/wp-content/uploads/2024/01/image1-6-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/01/image1-3.png"
+to = "/wp-content/uploads/2024/01/image1-3-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/01/image1-4.png"
+to = "/wp-content/uploads/2024/01/image1-4-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/01/image2-2.png"
+to = "/wp-content/uploads/2024/01/image2-2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/01/image1-1.png"
+to = "/wp-content/uploads/2024/01/image1-1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/01/image2-1.png"
+to = "/wp-content/uploads/2024/01/image2-1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/01/image2-12.png"
+to = "/wp-content/uploads/2024/01/image2-12-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/01/image1-10.png"
+to = "/wp-content/uploads/2024/01/image1-10-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2024/01/image2.png"
+to = "/wp-content/uploads/2024/01/image2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/12/image2-10.png"
+to = "/wp-content/uploads/2023/12/image2-10-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/12/image1-9.png"
+to = "/wp-content/uploads/2023/12/image1-9-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/12/image1-8.png"
+to = "/wp-content/uploads/2023/12/image1-8-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/12/image2-7.png"
+to = "/wp-content/uploads/2023/12/image2-7-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/12/image1-6.png"
+to = "/wp-content/uploads/2023/12/image1-6-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/12/image2-5.png"
+to = "/wp-content/uploads/2023/12/image2-5-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/12/image1-5.png"
+to = "/wp-content/uploads/2023/12/image1-5-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/12/image2-4.png"
+to = "/wp-content/uploads/2023/12/image2-4-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/12/image2-3.png"
+to = "/wp-content/uploads/2023/12/image2-3-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/12/image1-4.png"
+to = "/wp-content/uploads/2023/12/image1-4-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/12/image1-3.png"
+to = "/wp-content/uploads/2023/12/image1-3-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/12/image2-2.png"
+to = "/wp-content/uploads/2023/12/image2-2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/12/image2.png"
+to = "/wp-content/uploads/2023/12/image2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/12/image1-2.png"
+to = "/wp-content/uploads/2023/12/image1-2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/11/image2-10.png"
+to = "/wp-content/uploads/2023/11/image2-10-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/11/image1-11.png"
+to = "/wp-content/uploads/2023/11/image1-11-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/11/image1-10.png"
+to = "/wp-content/uploads/2023/11/image1-10-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/11/image2-9.png"
+to = "/wp-content/uploads/2023/11/image2-9-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/11/image1-9.png"
+to = "/wp-content/uploads/2023/11/image1-9-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/11/image2-1.png"
+to = "/wp-content/uploads/2023/11/image2-1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/11/image1-1.png"
+to = "/wp-content/uploads/2023/11/image1-1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/11/image1-8.png"
+to = "/wp-content/uploads/2023/11/image1-8-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/11/image2-8.png"
+to = "/wp-content/uploads/2023/11/image2-8-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/11/image1-7.png"
+to = "/wp-content/uploads/2023/11/image1-7-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/11/image2-7.png"
+to = "/wp-content/uploads/2023/11/image2-7-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/11/image2-5.png"
+to = "/wp-content/uploads/2023/11/image2-5-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/11/image2-4.png"
+to = "/wp-content/uploads/2023/11/image2-4-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/11/image1-4.png"
+to = "/wp-content/uploads/2023/11/image1-4-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/11/image1-3.png"
+to = "/wp-content/uploads/2023/11/image1-3-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/11/image2-2.png"
+to = "/wp-content/uploads/2023/11/image2-2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/11/image1-2.png"
+to = "/wp-content/uploads/2023/11/image1-2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/10/image2-3.png"
+to = "/wp-content/uploads/2023/10/image2-3-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/10/image1.png"
+to = "/wp-content/uploads/2023/10/image1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/09/image1-3.png"
+to = "/wp-content/uploads/2023/09/image1-3-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/09/image2-2.png"
+to = "/wp-content/uploads/2023/09/image2-2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/09/image1.png"
+to = "/wp-content/uploads/2023/09/image1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/08/image2-10.png"
+to = "/wp-content/uploads/2023/08/image2-10-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/08/image1-12.png"
+to = "/wp-content/uploads/2023/08/image1-12-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/08/image2-9.png"
+to = "/wp-content/uploads/2023/08/image2-9-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/08/image1-7.png"
+to = "/wp-content/uploads/2023/08/image1-7-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/08/image2-6.png"
+to = "/wp-content/uploads/2023/08/image2-6-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/08/image2-5.png"
+to = "/wp-content/uploads/2023/08/image2-5-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/08/image1-6.png"
+to = "/wp-content/uploads/2023/08/image1-6-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/08/image1-4.png"
+to = "/wp-content/uploads/2023/08/image1-4-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/08/image1-3.png"
+to = "/wp-content/uploads/2023/08/image1-3-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/08/image2-1.png"
+to = "/wp-content/uploads/2023/08/image2-1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/08/image1-2.png"
+to = "/wp-content/uploads/2023/08/image1-2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/08/image2.png"
+to = "/wp-content/uploads/2023/08/image2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/08/image1-1.png"
+to = "/wp-content/uploads/2023/08/image1-1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/08/image2-2.png"
+to = "/wp-content/uploads/2023/08/image2-2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/07/image2-13.png"
+to = "/wp-content/uploads/2023/07/image2-13-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/07/image1-14.png"
+to = "/wp-content/uploads/2023/07/image1-14-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/07/image2-10.png"
+to = "/wp-content/uploads/2023/07/image2-10-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/07/image1-10.png"
+to = "/wp-content/uploads/2023/07/image1-10-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/07/image1-9.png"
+to = "/wp-content/uploads/2023/07/image1-9-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/07/image1-8.png"
+to = "/wp-content/uploads/2023/07/image1-8-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/07/image2-8.png"
+to = "/wp-content/uploads/2023/07/image2-8-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/07/image1.png"
+to = "/wp-content/uploads/2023/07/image1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/07/image2.png"
+to = "/wp-content/uploads/2023/07/image2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/06/image2-10.png"
+to = "/wp-content/uploads/2023/06/image2-10-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/06/image1-12.png"
+to = "/wp-content/uploads/2023/06/image1-12-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/06/image1-8.png"
+to = "/wp-content/uploads/2023/06/image1-8-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/06/image2-7.png"
+to = "/wp-content/uploads/2023/06/image2-7-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/06/image2-8.png"
+to = "/wp-content/uploads/2023/06/image2-8-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/06/image1-9.png"
+to = "/wp-content/uploads/2023/06/image1-9-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/06/image1-6.png"
+to = "/wp-content/uploads/2023/06/image1-6-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/06/image2-5.png"
+to = "/wp-content/uploads/2023/06/image2-5-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/06/image1-5.png"
+to = "/wp-content/uploads/2023/06/image1-5-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/06/image2-4.png"
+to = "/wp-content/uploads/2023/06/image2-4-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/06/image2-3.png"
+to = "/wp-content/uploads/2023/06/image2-3-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/06/image1-4.png"
+to = "/wp-content/uploads/2023/06/image1-4-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/06/image1-3.png"
+to = "/wp-content/uploads/2023/06/image1-3-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/06/image1-1.png"
+to = "/wp-content/uploads/2023/06/image1-1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/05/image1-10.png"
+to = "/wp-content/uploads/2023/05/image1-10-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/05/image2-10.png"
+to = "/wp-content/uploads/2023/05/image2-10-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/05/image1-9.png"
+to = "/wp-content/uploads/2023/05/image1-9-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/05/image1-8.png"
+to = "/wp-content/uploads/2023/05/image1-8-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/05/image2-9.png"
+to = "/wp-content/uploads/2023/05/image2-9-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/05/image1-7.png"
+to = "/wp-content/uploads/2023/05/image1-7-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/05/image2-7.png"
+to = "/wp-content/uploads/2023/05/image2-7-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/05/image1-6.png"
+to = "/wp-content/uploads/2023/05/image1-6-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/05/image2-5.png"
+to = "/wp-content/uploads/2023/05/image2-5-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/05/image1-4.png"
+to = "/wp-content/uploads/2023/05/image1-4-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/05/image2-4.png"
+to = "/wp-content/uploads/2023/05/image2-4-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/05/image2-3.png"
+to = "/wp-content/uploads/2023/05/image2-3-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/05/image2-2.png"
+to = "/wp-content/uploads/2023/05/image2-2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/05/image2-1.png"
+to = "/wp-content/uploads/2023/05/image2-1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/05/image1-1.png"
+to = "/wp-content/uploads/2023/05/image1-1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/05/image2.png"
+to = "/wp-content/uploads/2023/05/image2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/05/image1.png"
+to = "/wp-content/uploads/2023/05/image1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/03/image1-1.png"
+to = "/wp-content/uploads/2023/03/image1-1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/03/image2-1.png"
+to = "/wp-content/uploads/2023/03/image2-1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/03/image2.png"
+to = "/wp-content/uploads/2023/03/image2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/03/image1.png"
+to = "/wp-content/uploads/2023/03/image1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/02/image2.png"
+to = "/wp-content/uploads/2023/02/image2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2023/02/image1.png"
+to = "/wp-content/uploads/2023/02/image1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2022/11/image2.png"
+to = "/wp-content/uploads/2022/11/image2-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/2022/11/image1.png"
+to = "/wp-content/uploads/2022/11/image1-opt.jpg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/%2520retail/granary/default.htm"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/_vti_bin/shtml.dll/attract/modelvillage/menu.html/map"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/_vti_bin/shtml.dll/retail/unique/menu.html/map"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/_vti_bin/shtml.dll/scs/keepsakes/menu.html/map"
+to = "/food-and-wine/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/coachmans%2520rest/main.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/colonial/poplar.htm"
+to = "/poplar/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/colonial/willow.htm"
+to = "/willow/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/default.htm"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/hollyhock/main.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/hollyhock/moreinfo.htm"
+to = "/moreinfo/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accom/hollyhock/order.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/accommod.htm"
+to = "/accommod/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/alpha/default.htm"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/animals/understanding-joint-supplements-for-dogs-ensuring-optimal-canine-health/"
+to = "/category/animals/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/bicycle%2520hire/main.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/carriages/default.htm"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/celebrant/marriage.htm"
+to = "/marriage/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/crvwt/main.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/default.htm"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/exhibition%2520space/granary.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/maze/default.htm"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/modelvillage/default.htm"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/needaguide/"
+to = "/things-to-do/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/needaguide/default.htm"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/attract/zoodoo/zoodoo.htm"
+to = "/zoodoo/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/barracks.htm"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/business/explore-top-apprenticeship-job-opportunities-in-sydney-boost-your-career-today/"
+to = "/category/business/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/category/seo/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cn/history.html"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/conrad/plans.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/convict.htm"
+to = "/convict/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/default.htm"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/eats/default.htm"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/eats/mafoosies/default.htm"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/eats/stuckis/main.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/eats/stuckis/menu.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/gallery/main.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/ebvs.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/introduction.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/kingisland.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/links.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/location.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/newsletter.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/pierce%2520brosnan.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/progeny.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/sale%2520report.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/sales%2520enquiries.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/sires%2520in%2520use.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/granary/the%2520boss.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/history/default.htm"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/home/expert-hot-water-installation-services-ensuring-comfort-and-efficiency-in-your-home/"
+to = "/category/home/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/home/the-enduring-charm-of-freestanding-vanities-in-modern-bathrooms/"
+to = "/category/home/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/retail/bridge%2520books/main.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/retail/default.htm"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/retail/granary/default.htm"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/retail/lark/"
+to = "/shops-and-galleries/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/retail/lark/default.htm"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/retail/unique/default.htm"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/ambrose/main.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/default.htm"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/ewenique/default.htm"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/keepsakes/default.htm"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/teddies/default.htm"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/woodcraft/"
+to = "/shops-and-galleries/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/scs/woodcraft/default.htm"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/shops.htm"
+to = "/shops/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/shsc.htm"
+to = "/community/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/shsc/aboutus.htm"
+to = "/aboutus/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/shsc/contacts.htm"
+to = "/community/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/shsc/history.htm"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/shsc/introduction.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/shsc/links.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/shsc/sponsorship.htm"
+to = "/community/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/shsc/summercup2000.htm"
+to = "/community/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/sites/Barracks.htm"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/sites/barracks.htm"
+to = "/history/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/sites/Campania_House.htm"
+to = "/campania_house/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/sites/campania_house.htm"
+to = "/campania_house/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/sites/ewe_nique.htm"
+to = "/ewe_nique/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/sites/Kite_delights.htm"
+to = "/kite_delights/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/sites/kite_delights.htm"
+to = "/kite_delights/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/sites/laurel_cottage.htm"
+to = "/page_id_79/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/starandgarter.htm"
+to = "/where-to-stay/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/starandgarter/main.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/vineyard.htm"
+to = "/vineyard/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wedding%2520package/bookings.htm"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wedding%2520package/moreinfo.htm"
+to = "/moreinfo/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/weddings.htm"
+to = "/zh/weddings/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/zoom/"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/:a/:b/embed/*"
+to = "/:a/:b/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/:a/:b/amp/*"
+to = "/:a/:b/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/:a/:b/home.html"
+to = "/:a/:b/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/:a/embed/*"
+to = "/:a/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/:a/amp/*"
+to = "/:a/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/:a/home.html"
+to = "/:a/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/favicon.ico"
+to = "/favicon.svg"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/feed/*"
+to = "/blog/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/feed"
+to = "/blog/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/comments/feed/*"
+to = "/blog/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/author/*"
+to = "/blog/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/tag/*"
+to = "/blog/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-admin/*"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-login.php"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/xmlrpc.php"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-json/*"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/?p=*"
+to = "/"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]

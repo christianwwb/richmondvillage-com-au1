@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://richmondvillage.com.au/sitemap.xml
